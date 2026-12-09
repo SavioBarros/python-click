@@ -1,0 +1,71 @@
+﻿modulo,classe,linha,metodos,P,Q,LCOM1,CBO,dependencias
+core,ParameterSource,142,0,0,0,,0,
+core,Context,168,24,248,28,220,6,core.Command; core.ParameterSource; exceptions.Abort; exceptions.Exit; exceptions.UsageError; formatting.HelpFormatter
+core,Command,843,23,229,24,205,13,core.Context; core.Group; core.Option; core.Parameter; core.ParameterSource; exceptions.Abort; exceptions.ClickException; exceptions.Exit; exceptions.NoArgsIsHelpError; formatting.HelpFormatter; parser._OptionParser; shell_completion.CompletionItem; utils.PacifyFlushWrapper
+core,_FakeSubclassCheck,1445,2,0,1,0,0,
+core,_BaseCommand,1453,0,0,0,,2,core.Command; core._FakeSubclassCheck
+core,Group,1460,15,90,15,75,6,core.Argument; core.Command; core.Context; exceptions.NoArgsIsHelpError; formatting.HelpFormatter; shell_completion.CompletionItem
+core,_MultiCommand,1911,0,0,0,,2,core.Group; core._FakeSubclassCheck
+core,CommandCollection,1918,4,0,6,0,3,core.Command; core.Context; core.Group
+core,Parameter,1984,19,125,46,79,6,core.Context; core.ParameterSource; exceptions.BadParameter; exceptions.MissingParameter; parser._OptionParser; shell_completion.CompletionItem
+core,Option,2465,12,27,39,0,4,core.Context; core.Parameter; core.ParameterSource; parser._OptionParser
+core,Argument,3036,7,16,5,11,3,core.Context; core.Parameter; parser._OptionParser
+exceptions,ClickException,26,4,2,4,0,0,
+exceptions,UsageError,56,2,0,1,0,3,core.Command; core.Context; exceptions.ClickException
+exceptions,BadParameter,95,2,0,1,0,3,core.Context; core.Parameter; exceptions.UsageError
+exceptions,MissingParameter,137,3,1,2,0,3,core.Context; core.Parameter; exceptions.BadParameter
+exceptions,NoSuchOption,208,2,0,1,0,2,core.Context; exceptions.UsageError
+exceptions,BadOptionUsage,242,1,0,0,,2,core.Context; exceptions.UsageError
+exceptions,BadArgumentUsage,259,0,0,0,,1,exceptions.UsageError
+exceptions,NoArgsIsHelpError,268,2,0,1,0,2,core.Context; exceptions.UsageError
+exceptions,FileError,277,2,0,1,0,1,exceptions.ClickException
+exceptions,Abort,294,0,0,0,,0,
+exceptions,Exit,298,1,0,0,,0,
+formatting,HelpFormatter,104,12,39,27,12,0,
+parser,_Option,128,3,0,3,0,2,core.Option; parser._ParsingState
+parser,_Argument,182,2,0,1,0,3,core.Argument; exceptions.BadArgumentUsage; parser._ParsingState
+parser,_ParsingState,214,1,0,0,,1,core.Parameter
+parser,_OptionParser,222,10,20,25,0,10,core.Argument; core.Context; core.Option; core.Parameter; exceptions.BadOptionUsage; exceptions.NoSuchOption; exceptions.UsageError; parser._Argument; parser._Option; parser._ParsingState
+shell_completion,CompletionItem,57,2,0,1,0,0,
+shell_completion,ShellComplete,194,8,22,6,16,2,core.Command; shell_completion.CompletionItem
+shell_completion,BashComplete,298,3,3,0,3,2,shell_completion.CompletionItem; shell_completion.ShellComplete
+shell_completion,ZshComplete,357,2,1,0,1,2,shell_completion.CompletionItem; shell_completion.ShellComplete
+shell_completion,FishComplete,379,2,1,0,1,2,shell_completion.CompletionItem; shell_completion.ShellComplete
+testing,EchoingStdin,26,9,7,29,0,0,
+testing,BytesIOCopy,70,3,0,3,0,0,
+testing,StreamMixer,89,1,0,0,,1,testing.BytesIOCopy
+testing,_NamedTextIOWrapper,103,4,4,2,2,0,
+testing,Result,147,5,3,7,0,1,testing.CliRunner
+testing,CliRunner,225,6,12,3,9,5,core.Command; testing.EchoingStdin; testing.Result; testing.StreamMixer; testing._NamedTextIOWrapper
+types,ParamType,30,8,28,0,28,4,core.Context; core.Parameter; exceptions.BadParameter; shell_completion.CompletionItem
+types,CompositeParamType,163,1,0,0,,1,types.ParamType
+types,FuncParamType,171,3,0,3,0,3,core.Context; core.Parameter; types.ParamType
+types,UnprocessedParamType,195,2,1,0,1,3,core.Context; core.Parameter; types.ParamType
+types,StringParamType,207,2,1,0,1,3,core.Context; core.Parameter; types.ParamType
+types,Choice,233,10,21,24,0,4,core.Context; core.Parameter; shell_completion.CompletionItem; types.ParamType
+types,DateTime,401,6,9,6,3,3,core.Context; core.Parameter; types.ParamType
+types,_NumberParamTypeBase,472,1,0,0,,3,core.Context; core.Parameter; types.ParamType
+types,_NumberRangeBase,490,6,6,9,0,3,core.Context; core.Parameter; types._NumberParamTypeBase
+types,IntParamType,576,1,0,0,,1,types._NumberParamTypeBase
+types,IntRange,584,1,0,0,,2,types.IntParamType; types._NumberRangeBase
+types,FloatParamType,610,1,0,0,,1,types._NumberParamTypeBase
+types,FloatRange,618,2,1,0,1,2,types.FloatParamType; types._NumberRangeBase
+types,BoolParamType,661,2,1,0,1,3,core.Context; core.Parameter; types.ParamType
+types,UUIDParameterType,686,2,1,0,1,3,core.Context; core.Parameter; types.ParamType
+types,File,710,5,4,6,0,5,core.Context; core.Parameter; shell_completion.CompletionItem; types.ParamType; utils.LazyFile
+types,Path,835,5,3,7,0,4,core.Context; core.Parameter; shell_completion.CompletionItem; types.ParamType
+types,Tuple,1016,5,0,10,0,4,core.Context; core.Parameter; types.CompositeParamType; types.ParamType
+types,OptionHelpExtra,1161,0,0,0,,0,
+utils,LazyFile,109,9,24,12,12,1,exceptions.FileError
+utils,KeepOpenFile,197,6,9,6,3,0,
+utils,PacifyFlushWrapper,498,3,0,3,0,0,
+_compat,_NonClosingTextIOWrapper,56,3,2,1,1,1,_compat._FixupStream
+_compat,_FixupStream,82,6,0,15,0,0,
+_compat,_AtomicFile,452,7,13,8,5,0,
+_termui_impl,ProgressBar,44,19,119,52,67,0,
+_termui_impl,Editor,554,4,3,3,0,1,exceptions.ClickException
+_textwrap,TextWrapper,8,3,2,1,1,0,
+_winconsole,_WindowsConsoleRawIOBase,118,2,1,0,1,0,
+_winconsole,_WindowsConsoleReader,127,2,1,0,1,1,_winconsole._WindowsConsoleRawIOBase
+_winconsole,_WindowsConsoleWriter,162,2,1,0,1,1,_winconsole._WindowsConsoleRawIOBase
+_winconsole,ConsoleStream,194,7,13,8,5,0,
