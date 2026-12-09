@@ -1,0 +1,35 @@
+﻿
+FullName                                                                                  
+--------                                                                                  
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\conftest.py                         
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_arguments.py                   
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_basic.py                       
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_chain.py                       
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_commands.py                    
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_command_decorators.py          
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_compat.py                      
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_context.py                     
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_custom_classes.py              
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_defaults.py                    
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_formatting.py                  
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_imports.py                     
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_info_dict.py                   
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_normalization.py               
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_options.py                     
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_parser.py                      
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_shell_completion.py            
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_termui.py                      
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_testing.py                     
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_types.py                       
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\test_utils.py                       
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\typing\typing_aliased_group.py      
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\typing\typing_confirmation_option.py
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\typing\typing_group_kw_options.py   
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\typing\typing_help_option.py        
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\typing\typing_options.py            
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\typing\typing_password_option.py    
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\typing\typing_progressbar.py        
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\typing\typing_simple_example.py     
+C:\Users\Windows 10\Desktop\raio-x-python-click\tests\typing\typing_version_option.py     
+
+
