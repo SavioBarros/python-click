@@ -1,0 +1,8 @@
+﻿Projeto: Click
+Repositorio: https://github.com/pallets/click
+Commit: fd183b2ced1cb5857784fe7fb22f4982f671f098
+Versao: 8.2.1
+Python 3.14.0
+pip 26.3 from C:\Users\Windows 10\Desktop\raio-x-python-click\.venv\Lib\site-packages\pip (python 3.14) 
+git version 2.41.0.windows.1
+tokei 15.0.0 compiled with serialization support: json
