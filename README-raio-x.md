@@ -2,8 +2,12 @@
 
 IFPI — Campus Picos | Tecnologia em Análise e Desenvolvimento de Sistemas  
 Engenharia de Software III — Prof. Anthony  
-Sávio Ramon, Arthur Vieira e Pedro Arthur | 2026
 
+| Integrante | Contribuição no Projeto |
+|---|---|
+| Sávio Ramon | Configuração do ambiente, baseline e scripts de análise |
+| Arthur Vieira | Testes unitários (`tests/test_app_dir.py`) e análise de mutação |
+| Pedro Arthur | Revisão documental, validação de métricas e entregáveis |
 ## Escopo
 
 Análise acadêmica do Click (Pallets), tag 8.2.1, licença BSD-3-Clause. Este repositório acadêmico preserva os arquivos e a licença do projeto original. Não foi aberto Pull Request upstream (bônus externo dispensado). A contribuição local é `tests/test_app_dir.py`, três funções parametrizadas e nove casos. A refatoração de `open_url()` é uma proposta separada, não uma mudança de produção.
