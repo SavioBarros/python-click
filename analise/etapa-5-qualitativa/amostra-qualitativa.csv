@@ -1,0 +1,21 @@
+﻿funcao;linha;casos;aprovados;ignorados;asserts;pytest_raises;categoria;verifica;dubles_e_dependencias;FIRST
+tests/test_types.py::test_range;31;14;14;0;1;0;Unidade;Conversão numérica e limites/clamp;None atua como dummy de contexto/parâmetro (não usado no caminho válido).;F+ I+ R+ S+ T?
+tests/test_parser.py::test_split_arg_string;18;5;5;0;1;0;Unidade;Separação de argumentos, aspas e escapes;"Sem dublê; entradas textuais.";F+ I+ R+ S+ T?
+tests/test_utils.py::test_make_default_short_help;664;14;14;0;2;0;Unidade;Truncamento, parágrafos e limite de texto;"Sem dublê; função auxiliar de transformação da entrada.";F+ I+ R+ S+ T?
+tests/test_commands.py::test_iter_params_for_processing;346;34;34;0;1;0;Unidade;Ordenação por invocação, declaração e eager;Objetos Option reais.;F+ I+ R+ S+ T?
+tests/test_basic.py::test_boolean_conversion;247;12;12;0;2;0;Integração;Conversão de 12 representações booleanas via CLI;CliRunner é infraestrutura de execução, não mock.;F+ I+ R+ S+ T?
+tests/test_utils.py::test_styling;100;35;35;0;2;0;Integração;Geração e remoção de sequências ANSI;"Sem dublê; style e unstyle reais.";F+ I+ R+ S+ T?
+tests/test_compat.py::test_is_jupyter_kernel_output;4;1;1;0;1;0;Unidade;Reconhecer saída Jupyter ao decidir remoção ANSI;Stub de estado: __module__ simula identificação do stream.;F+ I+ R+ S+ T?
+tests/test_basic.py::test_basic_functionality;12;1;1;0;8;0;Integração;Ajuda, execução e opção desconhecida;"Comando local e CliRunner; sem mock de interação.";F+ I+ R+ S+ T?
+tests/test_arguments.py::test_nargs_star;9;1;1;0;2;0;Integração;Argumento variádico antes do destino;"CliRunner; comando local.";F+ I+ R+ S+ T?
+tests/test_commands.py::test_other_command_invoke;8;1;1;0;2;0;Integração;Invocação de outro comando pelo contexto;Comandos locais, CliRunner.;F+ I+ R+ S+ T?
+tests/test_options.py::test_custom_validation;484;1;1;0;2;0;Integração;Callback de validação e mensagem de erro;"Callback real do cenário; CliRunner.";F+ I+ R+ S+ T?
+tests/test_chain.py::test_basic_chaining;15;1;1;0;2;0;Integração;Ordem de execução de comandos encadeados;Comandos locais e CliRunner.;F+ I+ R+ S+ T?
+tests/test_context.py::test_parameter_source;529;6;6;0;1;0;Integração;Origem de parâmetro em seis situações;CliRunner controla ambiente e argumentos.;F+ I+ R+ S+ T?
+tests/test_testing.py::test_isolated_runner;428;1;1;0;2;0;Integração;Criação e remoção de diretório isolado;"Sistema de arquivos real; isolamento do runner.";F+ I+ R* S+ T?
+tests/test_shell_completion.py::test_full_complete;350;6;6;0;1;0;Integração;Resultados de completion Bash, Zsh e Fish;"Stub de _check_version na fixture; CliRunner.";F+ I* R+ S+ T?
+tests/test_termui.py::test_getchar_windows;344;16;16;0;1;0;Unidade;Leitura de caracteres com/sem eco;Stubs getwch/getwche retornam caractere escolhido.;F+ I+ R* S+ T?
+tests/test_imports.py::test_light_imports;59;1;1;0;1;0;Integração;Restrição dos módulos importados;"Subprocesso Python real; lista permitida.";F+ I+ R* S+ T?
+tests/test_termui.py::test_fast_edit;379;1;0;1;1;0;Integração;Edição de texto via sed;"Editor sed real; sem dublê.";F? I+ R* S+ T?
+tests/test_termui.py::test_edit;385;1;0;1;2;0;Integração;Edição de arquivo temporário via sed;Arquivo temporário e sed reais.;F? I+ R* S+ T?
+tests/test_utils.py::test_echo_via_pager;331;60;0;60;3;1;Integração;Saída do paginador, stdout, stderr e exceções;"Stub isatty; Popen parcial redireciona saída real; arquivo compartilhado.";F? I* R* S+ T?
