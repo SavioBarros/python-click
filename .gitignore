@@ -6,3 +6,8 @@ dist/
 htmlcov/
 .tox/
 docs/_build/
+
+# Arquivos locais da analise academica
+.venv/
+.venv-py314/
+codigo-analise-click.zip
