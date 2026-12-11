@@ -1,0 +1,3 @@
+Antes: mortos=0; sobreviventes=8; erros/timeout=0; score observado=0.00%
+Depois: mortos=8; sobreviventes=0; erros/timeout=0; score observado=100.00%
+Mutantes dirigidos; equivalência semântica não verificada automaticamente. Revisar logs e baselines.

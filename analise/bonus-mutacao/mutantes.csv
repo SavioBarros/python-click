@@ -1,0 +1,9 @@
+﻿id;descricao;original;mutacao;antes;depois
+M01;Inverter plataforma Windows;if WIN:;if not WIN:;sobrevivente;morto
+M02;Inverter escolha roaming;if roaming else;if not roaming else;sobrevivente;morto
+M03;Inverter fallback Windows;if folder is None:;if folder is not None:;sobrevivente;morto
+M04;Inverter force_posix;if force_posix:;if not force_posix:;sobrevivente;morto
+M05;Remover ponto do diretório POSIX;~/.{_posixify(app_name)};~/{_posixify(app_name)};sobrevivente;morto
+M06;Inverter detecção macOS;"sys.platform == ""darwin""";"sys.platform != ""darwin""";sobrevivente;morto
+M07;Ignorar XDG_CONFIG_HOME;"""XDG_CONFIG_HOME""";"""XDG_CONFIG_HOME_MUTANT""";sobrevivente;morto
+M08;Alterar diretório padrão Linux;"""~/.config""";"""~/.wrong-config""";sobrevivente;morto

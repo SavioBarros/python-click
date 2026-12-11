@@ -1,0 +1,56 @@
+Comando: ['C:\\Users\\Windows 10\\Desktop\\raio-x-python-click\\.venv\\Scripts\\python.exe', '-B', '-m', 'pytest', '-q', '--tb=short']
+Codigo de saida: 1
+FFFF.................................................................... [  9%]
+.....................................................x.................. [ 18%]
+........................................................................ [ 28%]
+........................................................................ [ 37%]
+........................................................................ [ 46%]
+........................................................................ [ 56%]
+........................................................................ [ 65%]
+...........ss..........................ss............................... [ 74%]
+.............................................s....s..................... [ 84%]
+......................s.ssssssssssssssssssssssssssssssssssssssssssssssss [ 93%]
+ssssssssssss..s.......sssss.......................                       [100%]
+================================== FAILURES ===================================
+___________________ test_get_app_dir_windows[True-APPDATA] ____________________
+tests\test_app_dir.py:14: in test_get_app_dir_windows
+    assert click.get_app_dir("Foo Bar", roaming=roaming) == expected
+E   AssertionError: assert 'C:\\Users\\W...ocal\\Foo Bar' == 'C:\\Users\\W...ming\\Foo Bar'
+E     
+E     Skipping 92 identical leading characters in diff, use -v to show
+E     - ws_True_0\roaming\Foo Bar
+E     ?           ^  ^^^^
+E     + ws_True_0\local\Foo Bar
+E     ?           ^ + ^
+________________ test_get_app_dir_windows[False-LOCALAPPDATA] _________________
+tests\test_app_dir.py:14: in test_get_app_dir_windows
+    assert click.get_app_dir("Foo Bar", roaming=roaming) == expected
+E   AssertionError: assert 'C:\\Users\\W...ming\\Foo Bar' == 'C:\\Users\\W...ocal\\Foo Bar'
+E     
+E     Skipping 92 identical leading characters in diff, use -v to show
+E     - ws_False0\local\Foo Bar
+E     ?           ^ - ^
+E     + ws_False0\roaming\Foo Bar
+E     ?           ^  ^^^^
+_______________ test_get_app_dir_windows_fallback[True-APPDATA] _______________
+tests\test_app_dir.py:21: in test_get_app_dir_windows_fallback
+    assert click.get_app_dir("Foo Bar", roaming=roaming) == os.path.join(
+E   AssertionError: assert 'C:\\Users\\W...ocal\\Foo Bar' == 'C:\\Users\\W...s 10\\Foo Bar'
+E     
+E     - C:\Users\Windows 10\Foo Bar
+E     + C:\Users\Windows 10\AppData\Local\Foo Bar
+E     ?                    ++++++++++++++
+____________ test_get_app_dir_windows_fallback[False-LOCALAPPDATA] ____________
+tests\test_app_dir.py:21: in test_get_app_dir_windows_fallback
+    assert click.get_app_dir("Foo Bar", roaming=roaming) == os.path.join(
+E   AssertionError: assert 'C:\\Users\\W...ming\\Foo Bar' == 'C:\\Users\\W...s 10\\Foo Bar'
+E     
+E     - C:\Users\Windows 10\Foo Bar
+E     + C:\Users\Windows 10\AppData\Roaming\Foo Bar
+E     ?                    ++++++++++++++++
+=========================== short test summary info ===========================
+FAILED tests/test_app_dir.py::test_get_app_dir_windows[True-APPDATA] - Assert...
+FAILED tests/test_app_dir.py::test_get_app_dir_windows[False-LOCALAPPDATA] - ...
+FAILED tests/test_app_dir.py::test_get_app_dir_windows_fallback[True-APPDATA]
+FAILED tests/test_app_dir.py::test_get_app_dir_windows_fallback[False-LOCALAPPDATA]
+4 failed, 692 passed, 73 skipped, 1 xfailed in 1.74s

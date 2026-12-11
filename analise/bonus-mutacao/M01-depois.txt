@@ -1,0 +1,92 @@
+Comando: ['C:\\Users\\Windows 10\\Desktop\\raio-x-python-click\\.venv\\Scripts\\python.exe', '-B', '-m', 'pytest', '-q', '--tb=short']
+Codigo de saida: 1
+FFFFFFFFF............................................................... [  9%]
+.....................................................x.................. [ 18%]
+........................................................................ [ 28%]
+........................................................................ [ 37%]
+........................................................................ [ 46%]
+........................................................................ [ 56%]
+........................................................................ [ 65%]
+...........ss..........................ss............................... [ 74%]
+.............................................s....s..................... [ 84%]
+......................s.ssssssssssssssssssssssssssssssssssssssssssssssss [ 93%]
+ssssssssssss..s.......sssss.......................                       [100%]
+================================== FAILURES ===================================
+___________________ test_get_app_dir_windows[True-APPDATA] ____________________
+tests\test_app_dir.py:14: in test_get_app_dir_windows
+    assert click.get_app_dir("Foo Bar", roaming=roaming) == expected
+E   AssertionError: assert 'C:\\Users\\W...nfig\\foo-bar' == 'C:\\Users\\W...ming\\Foo Bar'
+E     
+E     - C:\Users\Windows 10\AppData\Local\Temp\pytest-of-Windows 10\pytest-15\test_get_app_dir_windows_True_0\roaming\Foo Bar
+E     + C:\Users\Windows 10/.config\foo-bar
+________________ test_get_app_dir_windows[False-LOCALAPPDATA] _________________
+tests\test_app_dir.py:14: in test_get_app_dir_windows
+    assert click.get_app_dir("Foo Bar", roaming=roaming) == expected
+E   AssertionError: assert 'C:\\Users\\W...nfig\\foo-bar' == 'C:\\Users\\W...ocal\\Foo Bar'
+E     
+E     - C:\Users\Windows 10\AppData\Local\Temp\pytest-of-Windows 10\pytest-15\test_get_app_dir_windows_False0\local\Foo Bar
+E     + C:\Users\Windows 10/.config\foo-bar
+_______________ test_get_app_dir_windows_fallback[True-APPDATA] _______________
+tests\test_app_dir.py:21: in test_get_app_dir_windows_fallback
+    assert click.get_app_dir("Foo Bar", roaming=roaming) == os.path.join(
+E   AssertionError: assert 'C:\\Users\\W...nfig\\foo-bar' == 'C:\\Users\\W...s 10\\Foo Bar'
+E     
+E     - C:\Users\Windows 10\Foo Bar
+E     ?                     ^  ^^
+E     + C:\Users\Windows 10/.config\foo-bar
+E     ?                    ++++++++ ^  ^^
+____________ test_get_app_dir_windows_fallback[False-LOCALAPPDATA] ____________
+tests\test_app_dir.py:21: in test_get_app_dir_windows_fallback
+    assert click.get_app_dir("Foo Bar", roaming=roaming) == os.path.join(
+E   AssertionError: assert 'C:\\Users\\W...nfig\\foo-bar' == 'C:\\Users\\W...s 10\\Foo Bar'
+E     
+E     - C:\Users\Windows 10\Foo Bar
+E     ?                     ^  ^^
+E     + C:\Users\Windows 10/.config\foo-bar
+E     ?                    ++++++++ ^  ^^
+____________ test_get_app_dir_posix[darwin-False-False-relative0] _____________
+tests\test_app_dir.py:48: in test_get_app_dir_posix
+    assert os.path.normpath(actual) == os.path.normpath(os.path.join(str(tmp_path), *relative))
+E   AssertionError: assert 'C:\\Users\\W...ming\\Foo Bar' == 'C:\\Users\\W...port\\Foo Bar'
+E     
+E     - C:\Users\Windows 10\AppData\Local\Temp\pytest-of-Windows 10\pytest-15\test_get_app_dir_posix_darwin_0\Library\Application Support\Foo Bar
+E     + C:\Users\Windows 10\AppData\Roaming\Foo Bar
+_____________ test_get_app_dir_posix[darwin-True-False-relative1] _____________
+tests\test_app_dir.py:48: in test_get_app_dir_posix
+    assert os.path.normpath(actual) == os.path.normpath(os.path.join(str(tmp_path), *relative))
+E   AssertionError: assert 'C:\\Users\\W...ming\\Foo Bar' == 'C:\\Users\\W...n_1\\.foo-bar'
+E     
+E     - C:\Users\Windows 10\AppData\Local\Temp\pytest-of-Windows 10\pytest-15\test_get_app_dir_posix_darwin_1\.foo-bar
+E     + C:\Users\Windows 10\AppData\Roaming\Foo Bar
+______________ test_get_app_dir_posix[linux-True-True-relative2] ______________
+tests\test_app_dir.py:48: in test_get_app_dir_posix
+    assert os.path.normpath(actual) == os.path.normpath(os.path.join(str(tmp_path), *relative))
+E   AssertionError: assert 'C:\\Users\\W...ming\\Foo Bar' == 'C:\\Users\\W..._T0\\.foo-bar'
+E     
+E     - C:\Users\Windows 10\AppData\Local\Temp\pytest-of-Windows 10\pytest-15\test_get_app_dir_posix_linux_T0\.foo-bar
+E     + C:\Users\Windows 10\AppData\Roaming\Foo Bar
+_____________ test_get_app_dir_posix[linux-False-True-relative3] ______________
+tests\test_app_dir.py:48: in test_get_app_dir_posix
+    assert os.path.normpath(actual) == os.path.normpath(os.path.join(str(tmp_path), *relative))
+E   AssertionError: assert 'C:\\Users\\W...ming\\Foo Bar' == 'C:\\Users\\W...\xdg\\foo-bar'
+E     
+E     - C:\Users\Windows 10\AppData\Local\Temp\pytest-of-Windows 10\pytest-15\test_get_app_dir_posix_linux_F0\xdg\foo-bar
+E     + C:\Users\Windows 10\AppData\Roaming\Foo Bar
+_____________ test_get_app_dir_posix[linux-False-False-relative4] _____________
+tests\test_app_dir.py:48: in test_get_app_dir_posix
+    assert os.path.normpath(actual) == os.path.normpath(os.path.join(str(tmp_path), *relative))
+E   AssertionError: assert 'C:\\Users\\W...ming\\Foo Bar' == 'C:\\Users\\W...nfig\\foo-bar'
+E     
+E     - C:\Users\Windows 10\AppData\Local\Temp\pytest-of-Windows 10\pytest-15\test_get_app_dir_posix_linux_F1\.config\foo-bar
+E     + C:\Users\Windows 10\AppData\Roaming\Foo Bar
+=========================== short test summary info ===========================
+FAILED tests/test_app_dir.py::test_get_app_dir_windows[True-APPDATA] - Assert...
+FAILED tests/test_app_dir.py::test_get_app_dir_windows[False-LOCALAPPDATA] - ...
+FAILED tests/test_app_dir.py::test_get_app_dir_windows_fallback[True-APPDATA]
+FAILED tests/test_app_dir.py::test_get_app_dir_windows_fallback[False-LOCALAPPDATA]
+FAILED tests/test_app_dir.py::test_get_app_dir_posix[darwin-False-False-relative0]
+FAILED tests/test_app_dir.py::test_get_app_dir_posix[darwin-True-False-relative1]
+FAILED tests/test_app_dir.py::test_get_app_dir_posix[linux-True-True-relative2]
+FAILED tests/test_app_dir.py::test_get_app_dir_posix[linux-False-True-relative3]
+FAILED tests/test_app_dir.py::test_get_app_dir_posix[linux-False-False-relative4]
+9 failed, 687 passed, 73 skipped, 1 xfailed in 1.87s
